@@ -1,0 +1,35 @@
+#Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+#Virtualenv
+.venv/
+venv/
+env/
+
+#Jupyter
+.ipynb_checkpoints/
+
+#macOS
+.DS_Store
+
+#Model checkpoints/large binaries
+ckpt_unet3d/
+*.pt
+*.pth
+*.onnx
+*.ts.pt
+
+#Environment variables (never commit this)
+.env
+
+#Data
+SpineVoxel_Data/
+
+#Test fixtures (exclude actual medical images)
+tests/fixtures/*.mha
+tests/fixtures/*.nii
+tests/fixtures/*.nii.gz
+!tests/fixtures/README.md
