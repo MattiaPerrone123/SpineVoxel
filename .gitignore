@@ -1,13 +1,9 @@
 #Python
 __pycache__/
-*.py[cod]
-*.pyo
-*.pyd
+*.pyc
 
 #Virtualenv
 .venv/
-venv/
-env/
 
 #Jupyter
 .ipynb_checkpoints/
@@ -33,3 +29,6 @@ tests/fixtures/*.mha
 tests/fixtures/*.nii
 tests/fixtures/*.nii.gz
 !tests/fixtures/README.md
+
+#Artifacts
+*.egg-info/

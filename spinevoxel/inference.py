@@ -32,8 +32,8 @@ VAL_FRAC=0.2
 def load_session(onnx_path: Path) -> ort.InferenceSession:
     session=ort.InferenceSession(str(onnx_path))
     print(f"ONNX model loaded from {onnx_path}")
-    print(f"  Input  : {session.get_inputs()[0].name}  {session.get_inputs()[0].shape}")
-    print(f"  Output : {session.get_outputs()[0].name}  {session.get_outputs()[0].shape}")
+    print(f"  Input shape: {session.get_inputs()[0].shape}")
+    print(f"  Output shape: {session.get_outputs()[0].shape}")
     return session
 
 
